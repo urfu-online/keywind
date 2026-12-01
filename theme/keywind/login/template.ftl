@@ -82,7 +82,6 @@
             <@localeProvider.kw currentLocale=locale.current locales=locale.supported />
           </#if>
         </@nav.kw>
-        <a href="https://t.me/urfu_online_support_bot">Помощь</a>
 
       </@container.kw>
     </@body.kw>
